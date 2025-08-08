@@ -1,0 +1,56 @@
+.whitePaper {
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.747), rgba(0, 0, 0, 0.651)), url(../../assets/scfi9.jpg);
+}
+.whitePaper-container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.288);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.whitePaper-title {
+    color: var(--lightOrange);
+    font-size: 2em;
+
+}
+.whitePaper-subtitle {
+    color: rgb(214, 209, 140);
+    font-size: 1.3em;
+    margin-top: 10px;
+}
+.whitePaper-para {
+    color: var(--gray);
+    font-size: 1.2em;
+    line-height: 1.5em;
+    margin: 10px 0;
+
+}
+.whitePaper-button:hover {
+    border: 1px solid var(--gray);
+    color: var(--gray);
+}
+.readMoreClassName {
+    color: var(--white);
+    text-decoration: underline;
+    transition: .4s ease;
+}
+.readMoreClassName:hover {
+    opacity: .7;
+}
+.readLessClassName {
+    color: var(--white);
+    text-decoration: underline;
+    transition: .4s ease;
+    display: block;
+}
+.readLessClassName:hover {
+    opacity: .7;
+}
+@media screen and (max-width: 600px) {
+    .whitePaper-container {
+        width: 100%;
+    }      
+}

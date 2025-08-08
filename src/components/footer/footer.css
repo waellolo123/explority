@@ -1,0 +1,108 @@
+.footer {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.63);
+    /* background: url(../../assets/footerBack.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 20px 0;
+    margin-top: 100px;
+}
+.footer-container {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.footContainer{
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #EC510D;
+    border-top: 1px solid #EC510D;
+}
+.foot-top-section {
+    width: 300px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.foot-top-special {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.foot-top-imgCont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.footer-socials {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+}
+.footer-icon {
+    color: #EC510D;
+    margin: 0 20px;
+    font-size: 2em;
+    cursor: pointer;
+    transition: .4s ease;
+}
+.footer-icon:hover {
+    opacity: .7;
+}
+.foot-bottom-title {
+    color: var(--gray);
+    font-size: 1em;
+}
+.foot-top-img {
+    width: 200px;
+}
+.foot-top-title {
+   color: #EC510D;
+   font-size: 1.2em;
+}
+.foot-top-titleSm {
+    color: var(--gray);
+    margin: 5px 0;
+    line-height: 1.2em;
+}
+.footer-links {
+    color: #EC510D;
+    text-decoration: underline;
+    text-align: center;
+    font-size: 1.2em;
+    letter-spacing: .1em;
+    transition: .4s ease;
+}
+.footer-links:hover {
+    font-size: 1.3em;
+    letter-spacing: .2em;
+}
+.bottomContainer-title {
+    color: var(--gray);
+    font-size: 1em;
+    font-weight: 400;
+    margin: 10px 0;
+}
+@media screen and (max-width: 400px) {
+    .footContainer {
+       padding: 0;
+    }
+}
+

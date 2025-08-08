@@ -1,0 +1,394 @@
+.marsBaseP {
+    width: 100%;
+    margin: 0;
+    background-color: black;
+    background: url(../../assets/scfi1.jpg);
+    background-attachment: fixed;
+    /* background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; */
+    display: flex;
+    flex-direction: column;
+}
+.marsBase-boxes {
+    width: 80%;
+    margin: auto;
+    background-color: rgba(48, 48, 48, 0.507);
+    border-radius: 20px;
+}
+.marsBaseP-title {
+    width: 100%;
+    text-align: center;
+    font-size: 4em;
+    margin-top: 50px;
+    letter-spacing: .3em;
+    color: rgb(131, 131, 131);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.marsBaseP-titleSp {
+    color: #F0B90B;
+}
+.marsBase-box1 {
+    width: 95%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.box1-left {
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.left-para1 {
+    color: #a3a3a3;
+    line-height: 1.5em;
+    font-size: 1em;
+    
+}
+.left-para2 {
+    color: #F0B90B;
+    line-height: 1.5em;
+    font-size: 1em;
+}
+.left-para3 {
+    color: #a3a3a3;
+    line-height: 1.5em;
+    font-size: 1em;
+}
+.box1-right {
+    width: 50%;
+    height: 500px;
+    background: url(../../assets/marsB1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* *********************************** */
+.marsBase-box2 {
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.box2-card {
+    width: 350px;
+    height: 500px;
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+
+}
+.boxCard-title {
+    color: #F0B90B;
+}
+.boxCard-para {
+    color: #a3a3a3;
+    line-height: 1.5em;
+}
+.boxCard-img {
+    width: 100%;
+}
+/* ******************************** */
+.marsBase-box3 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.protagonists {
+    width: 50%;
+    padding: 10px;
+}
+.protagonists-titleBg {
+    color: #F0B90B;
+    font-size: 3em;
+}
+.protagonists-card {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    /* border: 1px solid #F0B90B; */
+}
+.protagonists-left {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.protagonists-left > img {
+    width: 80%;
+}
+.protagonists-title {
+    color: #F0B90B;
+}
+.protagonists-para {
+    color: #a3a3a3;
+    margin: 10px 0;
+    line-height: 1.5rem;
+}
+.protagonists-right {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.antagonists {
+    width: 50%;
+    padding: 10px;
+}
+/* *********************************** */
+.marsBase-box4 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+}
+.weapons-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.normal-weapons {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.weapon-card {
+    width: 250px;
+    margin: 20px;
+    padding: 15px;
+    background-color: #161616;
+    background: linear-gradient(rgba(0, 0, 0, 0.781), rgba(49, 49, 49, 0.87)), url(../../assets/war.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;   
+    transition: .4s ease;
+}
+.weaponCard-titleBg {
+    color: #a3a3a3;
+    margin: 10px 0;
+    font-size: 1em;
+}
+.weaponCard-titleSm {
+    display: flex;
+    align-items: center;
+    color: #F0B90B;
+    font-weight: 400;
+    margin: 3px 0;
+}
+.weapons-span {
+   color: #a3a3a3;
+   margin: 0 15px 0 0;
+   font-size: 1.5em;
+}
+.weapon-img {
+    margin: 10px 0;
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    align-self: center;
+    transition: .5s ease;
+}
+.weapon-img:hover {
+    box-shadow: 1px 1px 10px #F0B90B,
+                 1px 1px 10px orange;
+}
+.weapons-para {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.3em;
+    font-family: changa;
+    color: #a3a3a3;
+    text-align: center;
+    line-height: 1.5em;
+}
+.special-weapons {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.specialWeapons-title {
+    font-size: 3em;
+    align-self: center;
+    color: #F0B90B;
+    margin-top: 20px;
+    text-align: center;
+}
+.specialWeapon-titleSp {
+    color: #a3a3a3;
+    margin: 0 15px;
+}
+.SpweaponCard-titleBg {
+    font-size: 1em;
+    color: #F0B90B;
+    text-align: center;
+    margin: 5px 0;
+}
+.specialWeapon-para {
+    width: 70%;
+    text-align: center;
+    color: #a3a3a3;
+    font-size: 1.2em;
+    line-height: 1.5em;
+    font-family: changa;
+    margin: 20px 0;
+}
+.specialWeapon-para2 {
+    width: 70%;
+    text-align: center;
+    color: #F0B90B;
+    font-size: 1.2em;
+    line-height: 1.5em;
+    font-family: changa;
+    margin: 20px 0;
+}
+/* ******************************** */
+.marsBase-box5 {
+    width: 100%;
+    padding: 30px 0;
+
+}
+.marsBase-box5-container {
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: linear-gradient(rgba(0, 0, 0, 0.623), rgba(0, 0, 0, 0.308)), url(../../assets/talking9.jpg);
+    background-position: center;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+}
+.box5-card {
+    width: 90%;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-bottom: 1px solid #F0B90B;
+}
+.box5-para {
+    margin: 10px 0;
+    font-size: 1.1em;
+    color: #a3a3a3;
+    line-height: 1.5em;
+    text-align: center;
+
+}
+.box5-title {
+    color: #F0B90B;
+}
+.defSys-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+
+}
+/* .flou {
+  filter: blur(10px);   
+}
+.flou-title {
+    position: absolute;
+    color: white;
+} */
+@media screen and (max-width: 1857px) {
+    .marsBase-box1 {
+        flex-direction: column;
+    }
+    .box1-left {
+        width: 90%;
+        margin: auto;
+        padding: 0;
+    }
+    .box1-right {
+        width: 90%;
+        margin: auto;
+        margin-top: 20px;
+    }
+}
+@media screen and (max-width: 1301px) {
+    .marsBaseP-title {
+        font-size: 3em;
+    }
+    .protagonists-titleBg {
+        font-size: 2em;
+    }
+    .protagonists {
+        text-align: center;
+    }
+    .protagonists-card {
+        flex-direction: column;
+    }
+    .protagonists-left {
+        width: 100%;
+    }
+    .protagonists-right {
+        width: 80%;
+        margin-top: 20px;
+    }
+    .antagonists {
+       text-align: center;
+    }
+}
+@media screen and (max-width: 600px) {
+   .marsBase-boxes {
+    width: 90%;
+   } 
+   .marsBase-box3 {
+    flex-direction: column;
+   }
+   .marsBaseP-title {
+    font-size: 1.8em;
+   }
+   .specialWeapons-title {
+    font-size: 1.7em;
+    width: 100%;
+   }
+   .specialWeapon-para {
+    width: 90%;
+   }
+   .protagonists {
+    width: 100%;
+   }
+   .antagonists {
+    width: 100%;
+   }
+   .protagonists-titleBg {
+    font-size: 1.5em;
+   }
+   .specialWeapon-para2 {
+    width: 90%;
+   }
+}

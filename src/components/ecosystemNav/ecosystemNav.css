@@ -1,0 +1,40 @@
+.ecoNav {
+    width: 100%;
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ecoNav > ul {
+    display: flex;
+}
+.ecoNav > ul > li {
+    margin: 0 20px;
+    z-index: 90;
+}
+.ecoLink {
+    color: white;
+    font-size: 1.6em;
+    border-bottom: 1px solid var(--lightOrange);
+    transition: .3s ease;
+}
+.ecoLink:hover {
+    color: var(--lightOrange);
+    border-bottom: 1px solid white;
+}
+@media screen and (max-width: 805px) {
+    .ecoNav > ul {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+    .ecoNav > ul > li {
+        margin: 8px 0;
+        background-color: rgba(255, 255, 255, 0.151);
+        cursor: pointer;
+        transition: .4s ease;
+    }
+    .ecoNav > ul > li:hover {
+        background-color: rgba(255, 255, 255, 0.021);
+    }
+}

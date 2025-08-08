@@ -1,0 +1,106 @@
+.help_us {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 0;
+    padding: 50px;
+}
+.help_us-title {
+    font-size: 2em;
+    color: var(--lightOrange);
+    text-align: center;
+}
+.help_us-container {
+    width: 100%;
+    margin: auto;
+    border-radius: 20px;   
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+.help-top {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.helpTop-para {
+    width: 90%;
+    text-align: center;
+    font-family: roboto;
+    font-size: 1em;
+    font-weight: 500;
+    color: #c7c7c7;
+    margin: 10px 0;
+    line-height: 1.8em;
+}
+.help-bottom {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.help-section {
+    width: 350px;
+    height: 500px;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.466), rgba(0, 0, 0, 0.747)),url(../../assets/marss.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+.helpSection-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+.helpS-title {
+    font-size: 1.1em;
+    color: var(--lightOrange);
+    margin: 20px 0;
+
+
+}
+.helpS-para {
+    font-size: 1em;
+    color: #c7c7c7;
+    text-align: center;
+    line-height: 1.5em;
+}
+.helpS-btn {
+    padding: 10px 30px;
+    font-size: 1em;
+    background-color: var(--lightOrange);
+    color: #c7c7c7;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    position: absolute;
+    bottom: 30px;
+}
+.helpS-btn:hover {
+    opacity: .8;
+}
+@media screen and (max-width: 480px) {
+    .help_us {
+        padding: 10px;
+    
+    }
+    .help-section {
+        width: 90%;
+        height: 580px;
+    }
+}

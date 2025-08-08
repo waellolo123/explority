@@ -1,0 +1,135 @@
+.marsMission {
+   width: 100%;
+   background: linear-gradient(rgba(0, 0, 0, 0.253), rgba(3, 3, 3, 0.459)), url(../../assets/fantasy.jpg);
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   
+   
+}
+.marsM-box1 {
+    width: 90%;
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(48, 48, 48, 0.507);
+    border-radius: 20px;
+}
+.marsM-heading {
+    color: var(--lightOrange);
+    font-size: 5em;
+    margin: 20px 0;
+}
+.marsM-para {
+    width: 80%;
+    color: var(--white);
+    font-size: 1.4em;
+    line-height: 1.8em;
+    text-align: center;
+}
+.smuglers-box {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.sBox {
+    width: 400px;
+    height: 500px;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid var(--darkOrange);
+    border-radius: 15px;
+}
+.sBox-title {
+    color: var(--darkOrange);
+}
+.sBox-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+.sBox-para {
+    width: 90%;
+    color: white;
+    text-align: center;
+    line-height: 1.5em;
+}
+.sBox-span {
+    color: var(--darkOrange);
+    font-size: 1.8em;
+}
+.conditions-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.conditions-para {
+    margin: 20px 0;
+    font-size: 1.3em;
+    line-height: 1.5em;
+    display: flex;
+    color: var(--gray);
+    font-family: changa;
+    align-self: flex-start;
+    
+}
+.conditions-paraBullet {
+    color: var(--darkOrange);
+    font-size: 3em;
+    margin: 0 10px;
+}
+@media screen and (max-width: 1009px) {
+    .marsM-box1 {
+        width: 95%;
+        margin-top: 50px;
+    }
+    .marsM-heading {
+        font-size: 3em;
+    }
+    .marsM-para {
+        width: 90%;
+        font-size: 1em;
+    }
+    .sBox {
+        height: 550px;
+    }
+    .conditions-para {
+        font-size: 1em;
+    }
+}
+@media screen and (max-width: 1009px) {
+    .marsM-box1 {
+
+        padding: 10px;
+        margin-top: 30px;
+
+    }
+    .marsM-heading {
+        font-size: 2em;
+    }
+    .marsM-para {
+        font-size: 1em;
+        width: 100%;
+    }
+    .sBox {
+        width: 300px;
+        padding: 5px;
+    }
+    .sBox-img {
+        width: 280px;
+    }
+}
